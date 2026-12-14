@@ -1,0 +1,11 @@
+{
+  "name": "내 골프 노트",
+  "short_name": "골프 노트",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f6f2",
+  "theme_color": "#12422d",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
